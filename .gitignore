@@ -1,0 +1,6 @@
+images/
+embeddings.npy/
+faiss_index.index/
+*.pkl/
+multihead_mobilenet.pth/
+__pycache__/
